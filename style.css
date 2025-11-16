@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.intro {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 20px;
+}
+
+details {
+  background: white;
+  margin: 10px 0;
+  border-radius: 6px;
+  padding: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.domain-content {
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.question {
+  margin-bottom: 18px;
+}
+
+/* Likert styling */
+.likert label {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.likert {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+/* Binary (yes/no) */
+.binary label {
+  margin-right: 20px;
+}
+
+/* Buttons */
+button {
+  background: #0066cc;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+  display: block;
+}
+
+button:hover {
+  background: #0055aa;
+}
+
+/* Results section */
+#results {
+  background: white;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Results cards */
+.result-card {
+  padding: 15px;
+  border-radius: 6px;
+  margin: 12px 0;
+  color: white;
+}
+
+/* Colour categories */
+.high { background: #2ecc71; }
+.good { background: #3498db; }
+.trade { background: #e67e22; }
+.low { background: #e74c3c; }
+
+/* Print layout */
+@media print {
+  button, summary {
+    display: none;
+  }
+  details {
+    border: 1px solid black;
+  }
+  body {
+    background: white;
+  }
+}
